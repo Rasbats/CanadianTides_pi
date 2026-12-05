@@ -37,7 +37,7 @@
 
 #include <wx/fileconf.h>
 
-#include <cstdint>'
+#include <cstdint>
 #include "ocpn_plugin.h"  //Required for OCPN plugin functions
 #include "CanadianTidesgui_impl.h"
 

@@ -43,7 +43,7 @@
 
 #include "json/reader.h"
 #include "json/writer.h"
-#include <cstdint>'
+#include <cstdint>
 #include "ocpn_plugin.h"
 #include "TexFont.h"
 #include "pidc.h"
