@@ -38,6 +38,7 @@
 #include <wx/stdpaths.h>
 #include "config.h"
 #include "icons.h"
+#include <cstdint>'
 #include "ocpn_plugin.h"
 #include "icons.h"
 
